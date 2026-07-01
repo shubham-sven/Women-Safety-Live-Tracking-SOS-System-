@@ -1,0 +1,4 @@
+MongoDB primary connection failed: querySrv ECONNREFUSED _mongodb._tcp.cluster0.uku9enj.mongodb.net
+Trying the local development database...
+MongoDB unavailable. Starting with in-memory development auth store.
+connect ECONNREFUSED 127.0.0.1:27017
